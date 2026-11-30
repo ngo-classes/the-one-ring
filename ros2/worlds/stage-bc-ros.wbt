@@ -1,0 +1,139 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+
+WorldInfo {
+  basicTimeStep 64
+}
+Viewpoint {
+  orientation 0.2854575870232622 0.4309846188258194 -0.8560176542259043 1.3170493568906831
+  position -1.5635784912053845 3.703111914725986 2.798309513764133
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Floor {
+  size 1.8 1.8
+}
+Solid {
+  translation 0 0.87 0.075
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.25 0.4 0.55
+        roughness 1
+      }
+      geometry Box {
+        size 1.8 0.06 0.15
+      }
+    }
+  ]
+  name "north"
+  boundingObject Box {
+    size 1.8 0.06 0.15
+  }
+}
+Solid {
+  translation 0 -0.87 0.075
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.25 0.4 0.55
+        roughness 1
+      }
+      geometry Box {
+        size 1.8 0.06 0.15
+      }
+    }
+  ]
+  name "south"
+  boundingObject Box {
+    size 1.8 0.06 0.15
+  }
+}
+Solid {
+  translation 0.87 0 0.075
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.25 0.4 0.55
+        roughness 1
+      }
+      geometry Box {
+        size 0.06 1.8 0.15
+      }
+    }
+  ]
+  name "east"
+  boundingObject Box {
+    size 0.06 1.8 0.15
+  }
+}
+Solid {
+  translation -0.87 0 0.075
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.25 0.4 0.55
+        roughness 1
+      }
+      geometry Box {
+        size 0.06 1.8 0.15
+      }
+    }
+  ]
+  name "west"
+  boundingObject Box {
+    size 0.06 1.8 0.15
+  }
+}
+Solid {
+  translation 0.14 0.1 0.075
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.25 0.4 0.55
+        roughness 1
+      }
+      geometry Box {
+        size 0.12 0.5 0.15
+      }
+    }
+  ]
+  name "middle"
+  boundingObject Box {
+    size 0.12 0.5 0.15
+  }
+}
+Solid {
+  translation -0.38 -0.33 0.075
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.25 0.4 0.55
+        roughness 1
+      }
+      geometry Box {
+        size 0.3 0.12 0.15
+      }
+    }
+  ]
+  name "block"
+  boundingObject Box {
+    size 0.3 0.12 0.15
+  }
+}
+E-puck {
+  hidden translation_1 0 0.026 0.02
+  hidden rotation_1 0 -1 0 5.16191365590357e-08
+  hidden translation_2 0 -0.026 0.02
+  hidden rotation_2 0 -0.9999999999999999 0 5.16191365590357e-08
+  translation -0.5799999999996368 0.4499999999999998 -0.00018744696566137635
+  rotation 6.112968118451358e-10 6.108102959721946e-10 1 1.5699999999999998
+  name "csc331_epuck"
+  controller "socket_controller"
+}

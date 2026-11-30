@@ -1,0 +1,18 @@
+services:
+  demo:
+    build: .
+    image: csc331-webots-ros2:lyrical
+    container_name: csc331-webots-ros2
+    stdin_open: true
+    tty: true
+    init: true
+    working_dir: /demo
+    volumes:
+      - .:/demo
+    environment:
+      ROS_DOMAIN_ID: "33"
+      ROS_AUTOMATIC_DISCOVERY_RANGE: LOCALHOST
+      WEBOTS_BRIDGE_HOST: host.docker.internal
+      WEBOTS_BRIDGE_PORT: "8765"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
