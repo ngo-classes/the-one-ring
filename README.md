@@ -14,9 +14,12 @@ This repository contains the containerized environment for CSC331: Operating Sys
 
 - Docker and Docker Compose installed.
 - If using Windows, ensure git is configured to keep `LF` line endings:
-  ```bash
-  git config --global core.autocrlf false
-  ```
+
+```bash
+git config --global core.autocrlf false
+git clone -b csc331 https://github.com/ngo-classes/the-one-ring
+cd the-one-ring
+```
 
 ### Building and Running
 
@@ -26,20 +29,14 @@ To build and start the environment:
 docker compose up -d --build
 ```
 
-### Accessing the Environment
-
-The container maps port `2222` to SSH port `22`. You can connect via SSH or use a Docker-compatible IDE.
 
 ## Internal Structure
 
 - `docker/`: Contains the `Dockerfile`, install scripts, and base configurations.
 - `workspace/`: Local directory mapped to `/workspace` inside the container for persisting your work.
 
-## OSTEP Exercises
 
-The following topics are covered in the pre-installed OSTEP code:
-- CPU Virtualization (API, Scheduling)
-- Memory Virtualization (Intro)
-- Concurrency (Threads API, Locks, CVs, Semaphores)
-- Persistence/Files (Intro)
-- Distributed Systems Intro
+
+
+
+

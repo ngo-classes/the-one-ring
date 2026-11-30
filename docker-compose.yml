@@ -5,15 +5,9 @@ services:
     image: linhbngo/csc331:f2026
     volumes:
       - ./workspace:/workspace
+      - ../../../csc331:/opt/csc331
     ports:
-      - "22331:22"
-    hostname: csc331
-    container_name: csc331
-    user: "student"
-    deploy:
-      resources:
-        limits:
-          cpus: 4.0
-    cpuset: "0-1"
+      - "2222:22"
+    user: "1001:1001"
 volumes:
   home:
